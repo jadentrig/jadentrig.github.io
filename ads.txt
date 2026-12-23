@@ -1,0 +1,5 @@
+# ads.txt for jadentrig.github.io
+# One root file covers this host, including every project site under jadentrig.github.io/*
+# Replace pub-XXXXXXXXXXXXXXXX with the real Google AdSense publisher ID after approval.
+# Placeholder — not a live publisher ID:
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
